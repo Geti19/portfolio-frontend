@@ -1,0 +1,12 @@
+{
+  "name": "Sign Up",
+  "steps": [
+    "Visit http://localhost:5173",
+    "Click on 'Sign Up' button",
+    "Type user name in the name input",
+    "Type email in the email input",
+    "Type password in the password input",
+    "Click on 'Create account' button",
+    "Verify that 'Sign In' link or button is visible"
+  ]
+}

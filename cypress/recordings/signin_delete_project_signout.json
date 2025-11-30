@@ -1,0 +1,16 @@
+{
+  "name": "Sign In, delete project, and sign out",
+  "steps": [
+    "Visit http://localhost:5173",
+    "Click on 'Sign In' button",
+    "Type email in the email input",
+    "Type password in the password input",
+    "Click on 'Sign in' button",
+    "Click on 'Projects' navigation link",
+    "Locate an existing project in the list",
+    "Click on 'Delete' button for that project",
+    "Confirm the deletion in the browser confirmation dialog",
+    "Verify that the project no longer appears in the list",
+    "Click on 'Sign Out' button"
+  ]
+}

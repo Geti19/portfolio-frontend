@@ -1,0 +1,17 @@
+{
+  "name": "Sign In, edit project, and sign out",
+  "steps": [
+    "Visit http://localhost:5173",
+    "Click on 'Sign In' button",
+    "Type email in the email input",
+    "Type password in the password input",
+    "Click on 'Sign in' button",
+    "Click on 'Projects' navigation link",
+    "Locate an existing project in the list",
+    "Click on 'Edit' button for that project",
+    "Update the project title or description or link",
+    "Click on 'Update project' button",
+    "Verify that the updated project appears in the list",
+    "Click on 'Sign Out' button"
+  ]
+}
